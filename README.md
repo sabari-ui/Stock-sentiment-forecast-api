@@ -13,7 +13,7 @@ Built with FastAPI, yfinance, HuggingFace Transformers, and Prophet, deployed on
 **Quickstart**
 
 1️⃣ Clone the repo
-git clone https://github.com/your-username/stock-sentiment-forecast-api.git
+git clone https://github.com/sabari-ui/stock-sentiment-forecast-api.git
 cd stock-sentiment-forecast-api
 
 2️⃣ Setup environment
